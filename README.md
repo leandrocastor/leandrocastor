@@ -297,7 +297,7 @@
 <!-- STATUS-METRICS:START -->
 | Métrica | Valor | Tendência |
 |---|:---:|:---:|
-| Last commit | 06/11/2026 | — |
+| Last commit | sem dados recentes | — |
 | Contribuições (mês atual) | 0 | — |
 | Streak atual | 0 dia(s) | — |
 | Repositórios ativos | 1 | — |
