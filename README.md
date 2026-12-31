@@ -297,10 +297,10 @@
 <!-- STATUS-METRICS:START -->
 | Métrica | Valor | Tendência |
 |---|:---:|:---:|
-| Last commit | sem dados recentes | — |
+| Last commit | 30/12/2026 | — |
 | Contribuições (mês atual) | 0 | — |
 | Streak atual | 0 dia(s) | — |
-| Repositórios ativos | 1 | — |
+| Repositórios ativos | 2 | — |
 <!-- STATUS-METRICS:END -->
 
 > ℹ️ Certificações e menções são atualizadas manualmente; as demais linhas são recalculadas automaticamente pelo workflow.
